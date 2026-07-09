@@ -1,11 +1,11 @@
 # Urbanclap Clone — White-Label On-Demand Service Marketplace Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxurbanclap.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/urbanclap-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/urbanclap-clone/#pricing)
 [![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
 
-**MXDemo** is a production-ready, white-label Urbanclap clone: a complete on-demand service marketplace with user, pro, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**MXUrbanClap** is a production-ready, white-label Urbanclap clone: a complete on-demand service marketplace with user, pro, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
 > 🛠️ **See it running before you talk to anyone.** Live user app, pro dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/urbanclap-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 User App | [mas.mimeld.com](https://mas.mimeld.com) | Book, track, pay, rate service pro |
-| 🌐 Web Booking | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full marketplace experience in browser |
+| 🌐 Web Booking | [mxurbanclap.mimeld.com](https://mxurbanclap.mimeld.com) | Full marketplace experience in browser |
 | 🔧 Pro Dashboard | [Solution page → Demo](https://miracuves.com/urbanclap-clone#demo) | Jobs, schedule, earnings, payouts |
 | 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/urbanclap-clone#demo) | Pros, categories, commissions, analytics |
 
@@ -29,10 +29,10 @@ Demo credentials for all environments: **[miracuves.com/urbanclap-clone → Demo
 Most on-demand scripts stop at "search a pro." This platform ships with the features that actually run a service *marketplace*:
 
 - **AI Quote Engine** — auto-generates quote ranges based on job description, location, time, and pro rates — what Thumbtack and TaskRabbit do
-- **Multi-Category Marketplace** — 
-- **Background-Checked Pros** — cleaning, handyman, wellness, tutoring, beauty — same onboarding, same wallet, different taxonomy
-- **Recurring-Booking Engine** — users rate pros, pros rate users — same trust mechanics Uber pioneered
-- **Two-Way Ratings** — weekly/bi-weekly housecleaning, dog walks, tutoring — drives LTV
+- **Multi-Category Marketplace** — cleaning, handyman, wellness, tutoring, beauty — same onboarding, same wallet, different taxonomy
+- **Background-Checked Pros** — ID + background checks pre-onboarding — what consumers actually pay premium for
+- **Recurring-Booking Engine** — weekly/bi-weekly housecleaning, dog walks, tutoring — drives LTV
+- **Two-Way Ratings** — users rate pros, pros rate users — same trust mechanics Uber pioneered
 
 ## 📦 Core Features
 
@@ -106,9 +106,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Urbanclap Clone
-{MX_NAME}         MXDemo
+{MX_NAME}         MXUrbanClap
 {CATEGORY}        On-Demand Service Marketplace Platform
-{DEMO_WEB}        mxdemo.mimeld.com
+{DEMO_WEB}        mxurbanclap.mimeld.com
 {PRICE}           $2,899
 {SLUG}            urbanclap-clone
 {SOLUTION_URL}    https://miracuves.com/urbanclap-clone/
